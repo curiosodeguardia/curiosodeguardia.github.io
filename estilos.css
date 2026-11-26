@@ -1,0 +1,94 @@
+/* El Curioso de Guardia · web (sin fuentes ni scripts externos: ninguna petición a terceros) */
+:root {
+  --tinta: #151d33;
+  --tinta-media: #1f2a44;
+  --tinta-clara: #2c3a5c;
+  --mostaza: #f2b705;
+  --coral: #ff6b57;
+  --crema: #fff4e0;
+  --crema-suave: rgba(255, 244, 224, 0.78);
+  --ancho: 760px;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--tinta); }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--crema);
+  font: 17px/1.65 "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  background:
+    radial-gradient(1.5px 1.5px at 12% 18%, rgba(255, 244, 224, 0.55), transparent 60%),
+    radial-gradient(1.5px 1.5px at 78% 9%, rgba(255, 244, 224, 0.45), transparent 60%),
+    radial-gradient(2px 2px at 64% 31%, rgba(255, 244, 224, 0.35), transparent 60%),
+    radial-gradient(1.5px 1.5px at 30% 44%, rgba(255, 244, 224, 0.3), transparent 60%),
+    radial-gradient(2px 2px at 88% 62%, rgba(242, 183, 5, 0.5), transparent 60%),
+    radial-gradient(1.5px 1.5px at 8% 74%, rgba(255, 244, 224, 0.35), transparent 60%),
+    radial-gradient(ellipse at 50% 30%, #2b3a63 0%, transparent 60%),
+    linear-gradient(180deg, #121a30 0%, #1c2644 60%, #202b4d 100%);
+  background-attachment: fixed;
+}
+
+a { color: var(--mostaza); text-underline-offset: 3px; }
+a:hover { color: #ffd34d; }
+
+.contenedor { max-width: var(--ancho); margin: 0 auto; padding: 0 22px; }
+
+/* cabecera */
+.cabecera { padding: 22px 0; }
+.cabecera .contenedor { display: flex; align-items: center; gap: 14px; }
+.cabecera img { width: 46px; height: 46px; border-radius: 50%; border: 3px solid var(--mostaza); }
+.marca { font-weight: 800; letter-spacing: 0.02em; line-height: 1.05; text-decoration: none; color: var(--crema); }
+.marca span { display: block; color: var(--mostaza); }
+
+/* portada */
+.portada { text-align: center; padding: 40px 0 30px; }
+.portada img {
+  width: 190px; height: 190px; border-radius: 50%;
+  border: 6px solid var(--mostaza);
+  box-shadow: 0 0 60px rgba(242, 183, 5, 0.25);
+}
+.portada h1 {
+  margin: 22px 0 4px;
+  font-size: clamp(2.2rem, 7vw, 3.6rem);
+  font-weight: 900; line-height: 1; letter-spacing: -0.01em;
+  color: var(--mostaza);
+}
+.portada h1 span { display: block; color: var(--crema); font-size: 0.62em; margin-top: 6px; }
+.eslogan { font-size: 1.2rem; color: var(--crema-suave); margin: 14px 0 26px; }
+.etiqueta {
+  display: inline-block; background: var(--coral); color: var(--crema);
+  font-weight: 800; border-radius: 99px; padding: 6px 18px; font-size: 0.95rem;
+}
+
+.redes { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 30px 0 8px; }
+.redes a {
+  text-decoration: none; color: var(--crema); font-weight: 700;
+  background: var(--tinta-clara); border: 2px solid rgba(255, 244, 224, 0.12);
+  border-radius: 12px; padding: 10px 16px;
+}
+.redes a:hover { border-color: var(--mostaza); color: var(--crema); }
+
+/* tarjetas */
+.tarjeta {
+  background: rgba(31, 42, 68, 0.82); border: 1px solid rgba(255, 244, 224, 0.1);
+  border-radius: 18px; padding: 26px 28px; margin: 22px 0;
+}
+.tarjeta h2 { margin-top: 0; color: var(--mostaza); font-size: 1.35rem; }
+.series { list-style: none; padding: 0; margin: 0; }
+.series li { padding: 8px 0; border-bottom: 1px dashed rgba(255, 244, 224, 0.12); }
+.series li:last-child { border-bottom: 0; }
+
+/* textos legales */
+.legal h1 { color: var(--mostaza); font-size: 2rem; line-height: 1.15; margin: 20px 0 6px; }
+.legal h2 { color: var(--mostaza); font-size: 1.2rem; margin-top: 30px; }
+.legal .fecha { color: var(--crema-suave); font-size: 0.95rem; }
+.legal p, .legal li { color: var(--crema-suave); }
+.legal strong { color: var(--crema); }
+.idioma { border-top: 2px solid var(--mostaza); margin-top: 48px; padding-top: 10px; }
+
+/* pie */
+.pie { text-align: center; padding: 34px 0 44px; color: var(--crema-suave); font-size: 0.92rem; }
+.pie nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 18px; margin-bottom: 8px; }
